@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "WeChat Article Reader"
+  short_description: "Read and extract content from WeChat public article URLs."
+  default_prompt: "Use $wechat-article-reader to fetch a WeChat public article URL, extract the metadata and body text, then summarize it."
